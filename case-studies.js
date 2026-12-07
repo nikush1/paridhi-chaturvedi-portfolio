@@ -18,7 +18,7 @@ window.CASES = {
   ],
   result: 'A 35-second founder reel where the grade change does the comedy and the offer lands as the payoff, ready for both organic posting and paid ads.'
 },
-'th-festive-sale-2': {
+'th-festive-sale-2': { short: 'Lakshmi Ji Has Arrived',
   title: 'Lakshmi Ji Has Already Arrived', length: '0:33', client: 'BeastLife', format: '9:16 Reel · Hindi', role: 'Edit, motion graphics, sound',
   tools: ['Premiere Pro', 'After Effects'],
   desc: 'Gaurav Taneja tells viewers that Lakshmi ji\'s blessing has already come to them in the form of BeastLife\'s Biggest Festive Sale, and to buy supplements before it ends.',
@@ -46,7 +46,7 @@ window.CASES = {
   ],
   result: 'A tight 20-second ad that gets from hook to offer in seconds, designed to carry the last days of the sale.'
 },
-'th-mass-gainer': {
+'th-mass-gainer': { short: 'Why People Choose It',
   title: 'Why People Choose This Gainer', length: '0:24', client: 'BeastLife', format: '9:16 Reel · Hindi', role: 'Edit, motion graphics, B-roll, sound',
   tools: ['Premiere Pro', 'After Effects', 'Higgsfield'],
   desc: 'A creator checks the ingredients of BeastLife\'s Anabolic Mass Gainer and explains why it suits people trying to raise their daily calorie intake: 22 g protein and 92 g carbs per serving.',
@@ -74,7 +74,7 @@ window.CASES = {
   ],
   result: 'A 28-second trust ad that turns a lab document into the hero shot, built around one clear idea: smart choices go beyond the label.'
 },
-'th-aditi': {
+'th-aditi': { featured: true, short: 'Not All Gainers Are Equal',
   title: 'Not All Mass Gainers Are Equal', length: '0:40', client: 'BeastLife', format: '9:16 Reel · English', role: 'Edit, motion design, sound',
   tools: ['Premiere Pro', 'After Effects'],
   desc: 'Aditi explains glycemic index: a popular gainer tests at GI 71.39 while BeastLife\'s millet-based Anabolic Mass Gainer is 46.05. Then she announces the Black Friday sale with a PS5 + GTA 6 giveaway.',
@@ -116,7 +116,7 @@ window.CASES = {
   ],
   result: 'A long-form explainer that stays watchable, mixing talking head, AI visuals and product shots every few seconds.'
 },
-'th-farm-story': {
+'th-farm-story': { featured: true,
   title: 'Fine, I Cheated', length: '0:55', client: 'BeastLife', format: '9:16 Reel · English', role: 'Edit, grade, typography, sound',
   tools: ['Premiere Pro', 'After Effects'],
   desc: 'A dramatic black-and-white "confession" about leaving a bland partner for someone with flavour, revealed as BeastLife Performance Protein, leading into the Beast Birthday Sale.',
@@ -132,6 +132,20 @@ window.CASES = {
 },
 
 /* ---------------- FLEX EDITS ---------------- */
+'flex-roast-rangers': { featured: true, short: 'Roast Rangers Teaser',
+  title: 'Roast Rangers: The Main Event Teaser', length: '0:36', client: 'Roast Rangers (comedy roast night)', format: '9:16 Event teaser', role: 'Edit, kinetic type, transitions, sound design',
+  tools: ['Premiere Pro', 'After Effects'],
+  desc: '"So you think this is it? We were just warming up." A hype teaser for Roast Rangers, a comedy-roast night at Laughter Foyer, Gurugram, built from the warm-up night to sell tickets for the main event.',
+  brief: 'Turn footage from the first Roast Rangers night into a teaser that makes people want to buy tickets for the next one on 4 October.',
+  challenge: 'Low-light night footage with mixed audio, and a tricky story: selling a future event using only footage of a past one, without it feeling like a recap.',
+  approach: [
+    'Opened on black with bold kinetic type ("So you think this is it?") so the hook works before any footage appears.',
+    'Hit the Red Bull can on "We were just warming up!" as the turn from tease to energy.',
+    'Cut the dancing, the "Pehchaan Kon?" game round and the roast mic moments fast, with film-burn and light-leak transitions to hide the low light.',
+    'Used a mirrored "Now imagine the main event" title as the payoff, then ended on a red ticket card with the date, time, venue and "Buy your tickets".'
+  ],
+  result: 'A 36-second teaser that reframes the first night as just the warm-up and ends on a clear ticket call to action. It\'s an event and nightlife edit beyond her brand work.'
+},
 'flex-satakshi': {
   title: 'Satakshi at HYROX Gujarat', length: '0:22', client: 'BeastLife athlete', format: '9:16 Flex reel', role: 'Edit, beat sync, grade',
   tools: ['Premiere Pro', 'After Effects'],
@@ -260,7 +274,7 @@ window.CASES = {
 },
 
 /* ---------------- AI ADS ---------------- */
-'ai-mona-lisa': {
+'ai-mona-lisa': { featured: true,
   title: 'Mona Lisa\'s Last-Day Tip', length: '0:15', client: 'BeastLife', format: '9:16 AI ad · Hindi', role: 'AI generation, lip-sync, edit, sound',
   tools: ['Higgsfield', 'Magnific', 'MiniMax', 'Premiere Pro'],
   desc: 'The Mona Lisa comes alive holding BeastLife Performance Protein and a free shaker to warn you it\'s the last day of the Great Bandhan Sale.',
@@ -288,7 +302,7 @@ window.CASES = {
   ],
   result: 'An 8-second spectacle ad that delivers the whole offer in one reveal and loops naturally.'
 },
-'ai-inspector': {
+'ai-inspector': { featured: true,
   title: 'The Interrogation', length: '0:20', client: 'BeastLife', format: '9:16 AI ad · English', role: 'AI generation, dialogue, edit, sound',
   tools: ['Higgsfield', 'MiniMax', 'Premiere Pro'],
   desc: 'A crime-drama parody: a detective questions a man who stole BeastLife supplements because they were "too expensive", then reveals Beast Saving Days with up to 25% off.',
