@@ -413,5 +413,103 @@ window.CASES = {
     'Ended on "Don\'t wait, order now!" with the sale badge.'
   ],
   result: 'A 15-second AI ad that gets attention by joking about being AI, and still lands the offer.'
+},
+'th-matcha-blind-test': {
+  title: 'Matcha vs Cold Coffee, Blindfolded', short: 'Matcha vs Cold Coffee', length: '0:38', client: 'BeastLife', format: '9:16 Reel · Office taste test', role: 'Edit, captions, memes, sound',
+  tools: ['Premiere Pro', 'After Effects'],
+  desc: 'A blindfolded office taste test: employees sip trendy matcha and BeastLife Cold Coffee Protein without knowing which is which. Matcha gets the faces; the cold coffee gets "this is really good".',
+  brief: 'Ride the matcha trend and show that the cold coffee protein tastes better, using real reactions instead of claims.',
+  challenge: 'Many people, quick sips and short reactions. The joke has to land in seconds and still end on the product.',
+  approach: [
+    'Opened with a host intro and a "matcha VS cold coffee" pop-up so the format is clear in two seconds.',
+    'Cut a blindfold montage as a grid of everyone putting masks on, to build the setup fast.',
+    'Used meme cutaways ("matcha be like:", "inner voice :)") for the bad reactions, and word-by-word captions for the good ones.',
+    'Closed on a clean product slate: 25 g protein, super tasty, gut friendly, and where to buy.'
+  ],
+  result: 'A 38-second trend-led reel that uses comedy for reach and real reactions for proof, and ends on the sale.'
+},
+'th-roti-protein-idli': {
+  title: 'Protein in an Idli?', short: 'Roti Protein Idli Test', length: '0:35', client: 'BeastLife', format: '9:16 Reel · Street sampling', role: 'Edit, captions, sound',
+  tools: ['Premiere Pro', 'After Effects'],
+  desc: 'People at an outdoor sampling stall try idlis made with BeastLife Roti Protein Mix. "Protein in such tasty form is unexpected." "Tastes exactly like my idli sambar."',
+  brief: 'Show that a protein atta works in everyday Indian food, through people tasting it for the first time.',
+  challenge: 'Outdoor footage with mixed light and background noise, and many short answers to turn into one story.',
+  approach: [
+    'Opened mid-bite with "you\'re probably wondering how she ended up like this" for an instant hook.',
+    'Ordered reactions from surprise to "I would definitely recommend this".',
+    'Popped key words on screen in bold green ("TASTY", "SAMBAR") and added a glitch reveal of the pack.',
+    'Showed the website on a phone, then ended on a slate: 13.5 g protein per serving and the stores it\'s sold in.'
+  ],
+  result: 'A 35-second social-proof reel that makes a new product feel familiar and easy to use.'
+},
+'listing-performance-protein': {
+  title: 'Performance Protein × Flipkart', short: 'Flipkart Protein Ad', length: '0:26', client: 'BeastLife (Flipkart listing)', format: '9:16 Flipkart listing ad · Hindi', role: 'Edit, motion graphics, sound',
+  tools: ['Premiere Pro', 'After Effects'],
+  desc: 'A founder-led Flipkart listing ad: most people get bloating and heaviness from protein, so BeastLife made a lactose-free Performance Protein with 25 g per serving and Ultra Absorb tech.',
+  brief: 'A short product video for the Flipkart listing that explains the problem, the fix and the key numbers.',
+  challenge: 'Marketplace viewers decide fast, so the problem, the product and the proof all had to fit in under 30 seconds.',
+  approach: [
+    'Kept the Flipkart badge on screen the whole time so it reads as a listing video.',
+    'Popped the pain points as bold red words ("Heaviness", "No Bloating").',
+    'Cut to a shaker scoop and a drinking shot to show the product in use, with "25 gm protein" on screen.',
+    'Ended on the Flipkart logo and a "Shop now" button.'
+  ],
+  result: 'A 26-second listing ad that turns a common complaint into a reason to buy.'
+},
+'listing-kacha-aam-bcaa': {
+  title: 'BCAA, the Kacha Aam Way', short: 'Kacha Aam BCAA', length: '0:30', client: 'BeastLife', format: '16:9 Listing video · English', role: 'Edit, motion graphics, B-roll, sound',
+  tools: ['Premiere Pro', 'After Effects'],
+  desc: 'A product video for BeastLife BCAA with electrolytes in a new kacha aam (raw mango) flavour: why sugary drinks crash you, and how leucine, isoleucine and valine help you push longer.',
+  brief: 'A widescreen video for the product page and marketplaces that explains BCAA simply and sells the new flavour.',
+  challenge: 'A science-heavy script (amino acids, electrolytes) for a general audience, kept to 30 seconds.',
+  approach: [
+    'Used a 3D "sugar rush" bloodstream shot to show the problem in one image.',
+    'Added gym B-roll split-screens to show what pushing your limits looks like.',
+    'Animated the pack in with "with electrolytes", and drew the leucine molecule as a clean callout.',
+    'Kept the presenter centred on a dark backdrop so the graphics stay readable.'
+  ],
+  result: 'A 30-second explainer that makes a supplement science story easy to follow and ends on "shop now".'
+},
+'listing-korean-ginseng': {
+  title: 'Korean Red Ginseng Launch', short: 'Korean Red Ginseng', featured: true, length: '0:50', client: 'BeastLife', format: '16:9 Listing video · Hindi', role: 'Edit, motion graphics, AI & stock B-roll, sound',
+  tools: ['Premiere Pro', 'After Effects', 'Higgsfield'],
+  desc: 'A launch video for BeastLife Korean Red Ginseng: daily stress and weak immunity drain your focus, ginseng is a herb used in traditional Chinese medicine, and this one is properly standardised.',
+  brief: 'Introduce a product most Indian buyers don\'t know, explain why it\'s better than cheap ginseng, and do it in under a minute.',
+  challenge: 'A new category with a lot of detail (sourcing, dosage, ginsenosides, absorption). Too much text would lose people; too little would not build trust.',
+  approach: [
+    'Opened with stress B-roll (office, late-night laptop) so the problem comes before the product.',
+    'Showed the raw roots and an "age reversal properties" title to explain what ginseng is.',
+    'Built an animated capsule breakdown with callouts that appear one by one: 400 mg Korean red ginseng, 22% ginsenosides, black pepper extract.',
+    'Added an animated bar chart for the research point, a cinematic product reveal, and the presenter for the close.'
+  ],
+  result: 'A 50-second launch video that teaches a new category, shows the formula clearly and builds trust before asking for the sale.'
+},
+'listing-melatonin': {
+  title: 'Fix Your Sleep Cycle', short: 'Melatonin+ Sleep Ad', length: '0:36', client: 'BeastLife', format: '16:9 Listing video · Hindi', role: 'Edit, motion graphics, B-roll, sound',
+  tools: ['Premiere Pro', 'After Effects'],
+  desc: 'A product video for BeastLife Melatonin+: late-night scrolling and stress ruin your sleep cycle, and melatonin with vitamin B6 helps your body make it naturally.',
+  brief: 'A calm, clear product video for the listing that explains melatonin and how this formula helps.',
+  challenge: 'Make a sleep product feel premium and calm, while still being punchy enough to hold attention.',
+  approach: [
+    'Opened on a "SLEEP CYCLE" title with a soft spotlight and sparkles around the presenter.',
+    'Used a glowing 3D brain for the science, and phone-in-bed and tired-at-work B-roll for the problem.',
+    'Revealed the bottle on a lit pedestal next to the BeastLife wordmark.',
+    'Used a serif "fix your Sleep Cycle…" caption for a softer tone than the gym ads.'
+  ],
+  result: 'A 36-second listing video with a calmer look that fits a sleep product, and still ends on the product.'
+},
+'listing-preworkout': {
+  title: 'Feel Your Muscles Roar', short: 'Beast Mode Pre-Workout', length: '0:30', client: 'BeastLife', format: '16:9 Listing video · Hindi', role: 'Edit, motion graphics, B-roll, sound',
+  tools: ['Premiere Pro', 'After Effects'],
+  desc: 'A product video for Beast Mode pre-workout: "Workout done, but still no pump?" Normal pre-workouts are just caffeine, 10 minutes of hype and then a crash. This one is built for pump and focus.',
+  brief: 'A high-energy listing video that explains why this pre-workout is different and shows the formula.',
+  challenge: 'Match the "beast mode" energy of the brand while keeping the dosage numbers clear.',
+  approach: [
+    'Opened with a big "WORKOUT" title behind the presenter over a gym backdrop.',
+    'Showed the problem with gym B-roll and red "NO PUMP / NO FOCUS" split-screen labels.',
+    'Built a fiery panther product card, "Feel your muscles roar", with caffeine 300 mg, L-arginine 500 mg and betaine 500 mg.',
+    'Ended on the presenter\'s line "faad doge" as a bold caption.'
+  ],
+  result: 'A 30-second, high-energy product video that makes the formula easy to read and fits the brand.'
 }
 };

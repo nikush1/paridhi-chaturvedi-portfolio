@@ -196,6 +196,8 @@ canvas.rv{position:absolute;inset:0;width:100%;height:100%;display:block}
 #lbBody.cs{display:grid;grid-template-columns:auto minmax(320px,500px);gap:clamp(28px,4vw,56px);width:min(1180px,100%);height:calc(100svh - 112px);align-items:stretch;justify-content:center}
 #lbBody.cs .vw{display:grid;place-items:center;min-height:0}
 #lbBody.cs video{height:100%;max-height:calc(100svh - 112px);width:auto;max-width:100%}
+#lbBody.cs.wide{grid-template-columns:minmax(0,1fr) minmax(300px,420px);width:min(1320px,100%)}
+#lbBody.cs.wide video{width:100%;height:auto}
 .csi{overflow:auto;padding:4px 14px 40px 0;scrollbar-width:thin;scrollbar-color:rgba(246,212,139,.35) transparent;-webkit-mask:linear-gradient(#000 calc(100% - 40px),transparent)}
 .csi .ey{font:500 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 .csi h3{font:700 clamp(26px,2.4vw,38px)/1.08 var(--deco);margin:10px 0 14px;letter-spacing:.01em}
@@ -214,7 +216,7 @@ canvas.rv{position:absolute;inset:0;width:100%;height:100%;display:block}
 .slide figcaption span{color:var(--gold)}
 @media (max-width:860px){
   #lb.cs{padding:64px 18px 28px}
-  #lbBody.cs{grid-template-columns:1fr;height:auto;gap:26px}
+  #lbBody.cs,#lbBody.cs.wide{grid-template-columns:1fr;height:auto;gap:26px}
   #lbBody.cs video{height:auto;max-height:68svh}
   .csi{overflow:visible;-webkit-mask:none;padding:0 0 20px}
 }
@@ -278,6 +280,8 @@ canvas.rv{position:absolute;inset:0;width:100%;height:100%;display:block}
 .slider::-webkit-scrollbar{display:none}
 .slide{flex:none;scroll-snap-align:start;position:relative;border-radius:18px;overflow:hidden;background:var(--card);cursor:pointer;aspect-ratio:9/16;width:clamp(180px,20vw,270px);border:1px solid rgba(255,243,248,.08)}
 .wcard.photo .slide{aspect-ratio:4/5;width:clamp(220px,24vw,340px)}
+.wcard.listing .slide{aspect-ratio:16/9;width:auto;height:clamp(180px,19vw,270px)}
+.wcard.listing .slide.v916{aspect-ratio:9/16}
 .slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .slide:hover img{transform:scale(1.04)}
 .slide video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
@@ -477,6 +481,7 @@ body.cc #cur{display:block}
   .wcard{top:calc(70px + var(--i) * 10px);border-radius:24px}
   .wcard .arrows button{width:38px;height:38px}
   .slide{width:62vw}
+  .wcard.listing .slide{width:auto;height:46vw}
   .meme .pics{gap:10px}
   .meme .mast span{font-size:8px;max-width:6em}
   .meme .foot{flex-direction:column;gap:4px;font-size:9.5px}
@@ -528,7 +533,7 @@ body.cc #cur{display:block}
     <div id="intro">
       <div class="ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><b>SPELL-POWERED</b><span>video editor &amp; cinematographer</span></div>
       <h2>Meta ads, reels &amp; AI ads for D2C &amp; <em>fitness</em> brands.</h2>
-      <p class="cred">Executive Video Editor at <b>BeastLife</b> · 29 edits &amp; 5 case studies inside</p>
+      <p class="cred">Executive Video Editor at <b>BeastLife</b> · 36 edits &amp; 6 case studies inside</p>
     </div>
     <div class="go"><a class="q" href="#contact">GET A QUOTE IN 24 HOURS</a><a class="w" href="#work">SEE MY WORK ↓</a></div>
     <div id="hello" aria-live="polite"><i class="dot"></i><span data-greet>Hello! I'm online in Delhi NCR.</span></div>
@@ -557,7 +562,7 @@ body.cc #cur{display:block}
   <div class="head">
     <div><span class="eyebrow">01 — Selected work</span><h2>Built to stop the <em>scroll.</em></h2></div>
     <div class="filters" id="filters">
-      <button class="on" data-f="all">ALL</button><button data-f="reel" style="--fc:var(--pink)">TALKING HEAD</button><button data-f="flex" style="--fc:var(--gold)">FLEX EDITS</button><button data-f="ai" style="--fc:var(--lilac)">AI ADS</button><button data-f="photo" style="--fc:var(--mint)">PHOTOGRAPHY</button>
+      <button class="on" data-f="all">ALL</button><button data-f="reel" style="--fc:var(--pink)">TALKING HEAD</button><button data-f="flex" style="--fc:var(--gold)">FLEX EDITS</button><button data-f="ai" style="--fc:var(--lilac)">AI ADS</button><button data-f="listing" style="--fc:var(--mango)">LISTING VIDEOS</button><button data-f="photo" style="--fc:var(--mint)">PHOTOGRAPHY</button>
     </div>
   </div>
   <div class="deck" id="deck"></div>
@@ -736,7 +741,7 @@ import * as THREE from 'three';
     photo entries (ph) show a still image. Entries without src show a cute placeholder card. */
 const M = 'media/';
 const CS = window.CASES || {};
-const v = (title, cat, slug, hero) => ({title:(CS[slug] && (CS[slug].short || CS[slug].title)) || title, note:(CS[slug] && CS[slug].featured) ? '★ Case study' : '', cat, hero, slug, src:M + slug + '.mp4', preview:M + slug + '-loop.mp4', poster:M + slug + '.jpg'});
+const v = (title, cat, slug, hero, wide) => ({wide, title:(CS[slug] && (CS[slug].short || CS[slug].title)) || title, note:(CS[slug] && CS[slug].featured) ? '★ Case study' : '', cat, hero, slug, src:M + slug + '.mp4', preview:M + slug + '-loop.mp4', poster:M + slug + '.jpg'});
 const ph = (title, n) => ({title, cat:'photo', img:M + 'photo-0' + n + '.jpg'});
 /* hero = true puts the video on the 3D strip in the landing (the first 8 of those land in the grid) */
 const WORK = [
@@ -746,6 +751,9 @@ const WORK = [
   v('Mass Gainer Macros',     'reel', 'th-mass-gainer'),
   v('Ishika · Creator Reel',  'reel', 'th-ishika', true),
   v('Random Texting',         'reel', 'th-random-texting'),
+  v('Matcha vs Cold Coffee',  'reel', 'th-matcha-blind-test'),
+  v('Roti Protein Idli',      'reel', 'th-roti-protein-idli'),
+  v('Flipkart Protein Ad',    'reel', 'listing-performance-protein'),
   v('Creator Talk',           'reel', 'th-creator-talk'),
   v('GT Festive Sale 2',      'reel', 'th-festive-sale-2'),
   v('GT Festive Sale 3',      'reel', 'th-festive-sale-3'),
@@ -769,11 +777,15 @@ const WORK = [
   v('Physique AI Ad',         'ai',   'ai-physique'),
   v('Bandhan Sale Combo',     'ai',   'ai-bandhan-combo'),
   v('Festive Gym Bag',        'ai',   'ai-festive-bag'),
+  v('Korean Red Ginseng',     'listing', 'listing-korean-ginseng', false, true),
+  v('Beast Mode Pre-Workout', 'listing', 'listing-preworkout', false, true),
+  v('Melatonin+',             'listing', 'listing-melatonin', false, true),
+  v('Kacha Aam BCAA',         'listing', 'listing-kacha-aam-bcaa', false, true),
   ph('Golden Hour', 1), ph('In the Leaves', 2), ph('Eyes', 3), ph('Light Painting', 4), ph('Hidden Pages', 5),
   ph('Red Scarf', 6), ph('Morning Dew', 7), ph('Violet Leaf', 8), ph('Product Still', 9),
 ];
-const CAT = {reel:'Talking head', flex:'Flex edit', ai:'AI ad', photo:'Photography'};
-const CATC = {reel:'var(--pink)', flex:'var(--gold)', ai:'var(--lilac)', photo:'var(--mint)'};
+const CAT = {reel:'Talking head', flex:'Flex edit', ai:'AI ad', listing:'Listing video', photo:'Photography'};
+const CATC = {reel:'var(--pink)', flex:'var(--gold)', ai:'var(--lilac)', listing:'var(--mango)', photo:'var(--mint)'};
 const PH = [['#ff8fc8','#8a3fd1','🪄'],['#c3a2ff','#3b1f73','🦉'],['#f6d48b','#b0477a','🔮'],['#ffb3d9','#5a2e8a','🕯️'],['#9fe8ff','#6a3fd1','🧹'],['#ffc3a0','#a03a7a','💌'],['#e7c6ff','#40205f','⚡'],['#8ff0d0','#3b2a7a','✨'],['#ffd6ea','#7a2e6a','📜']];
 const phOf = i => PH[i % PH.length];
 
@@ -787,7 +799,7 @@ const span = (p, a, b) => clamp((p - a) / (b - a));
 /* ---------- lightbox + menu ---------- */
 const lb = $('lb'), lbBody = $('lbBody');
 const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;'})[c]);
-const CATNAME = {reel:'Talking head', flex:'Flex edit', ai:'AI ad', photo:'Photography'};
+const CATNAME = {reel:'Talking head', flex:'Flex edit', ai:'AI ad', listing:'Listing video', photo:'Photography'};
 function caseHTML(w, c) {
   const li = a => a.map(x => `<li>${esc(x)}</li>`).join('');
   const head = `<span class="ey">${c.featured ? '★ Featured case study · ' : '✦ '}${CATNAME[w.cat] || ''}${c.length ? ' · ' + esc(c.length) : ''}</span>
@@ -814,7 +826,7 @@ function openWork(w) {
     Object.assign(v, {src:w.src, controls:true, autoplay:true, playsInline:true, disablePictureInPicture:true});
     v.setAttribute('controlsList', 'nodownload noplaybackrate noremoteplayback');
     if (c) {
-      lbBody.className = 'cs'; lb.classList.add('cs');
+      lbBody.className = 'cs' + (w.wide ? ' wide' : ''); lb.classList.add('cs');
       const vw = document.createElement('div'); vw.className = 'vw'; vw.appendChild(v); lbBody.appendChild(vw);
       lbBody.insertAdjacentHTML('beforeend', caseHTML(w, c));
       lbBody.querySelector('[data-close]').onclick = () => closeWork();
@@ -838,19 +850,20 @@ const GROUPS = [
   ['reel', 'Talking head', 'Hook-first reels and sale ads for Instagram and Shorts.'],
   ['flex', 'Flex & event edits', 'Beat-synced gym, HYROX and event edits that hit on every beat.'],
   ['ai', 'AI ads', 'Scroll-stopping AI-made ads, from city billboards to the Mona Lisa.'],
+  ['listing', 'Product & listing videos', 'Widescreen product explainers for Amazon, Flipkart and brand websites.'],
   ['photo', 'Photography', 'Portraits and still life, shot and graded by me.']];
 let n = 0;
 GROUPS.forEach(([cat, label, blurb]) => {
   const list = WORK.filter(w => w.cat === cat); if (!list.length) return;
   const card = document.createElement('article');
-  card.className = 'wcard ' + (cat === 'photo' ? 'photo' : 'tall'); card.dataset.cat = cat; card.style.setProperty('--i', n); card.style.setProperty('--c', CATC[cat]);
+  card.className = 'wcard ' + (cat === 'photo' ? 'photo' : cat === 'listing' ? 'listing' : 'tall'); card.dataset.cat = cat; card.style.setProperty('--i', n); card.style.setProperty('--c', CATC[cat]);
   card.innerHTML = `<header><span class="num">${String(++n).padStart(2, '0')}</span>`
     + `<div class="meta"><span class="cat">${list.length} ${cat === 'photo' ? (list.length === 1 ? 'photo' : 'photos') : (list.length === 1 ? 'video' : 'videos')}</span><h3>${label}</h3><p>${blurb}</p></div>`
     + `<div class="arrows"><button type="button" class="prev" aria-label="Previous ${label} video">←</button><button type="button" class="next" aria-label="Next ${label} video">→</button></div></header>`
     + `<div class="slider"></div>`;
   const slider = card.querySelector('.slider');
   list.forEach(w => {
-    const f = document.createElement('figure'); f.className = 'slide tile';
+    const f = document.createElement('figure'); f.className = 'slide tile' + (cat === 'listing' && !w.wide ? ' v916' : '');
     const prev = w.preview || w.src, [c1, c2, emo] = phOf(WORK.indexOf(w));
     f.innerHTML = w.img ? `<img src="${w.img}" alt="${w.title}, photograph by Paridhi Chaturvedi" loading="lazy">` : (prev ? `<video muted loop playsinline preload="none" src="${prev}"${w.poster ? ` poster="${w.poster}"` : ''}></video>`
         : `<div class="ph" style="--phbg:radial-gradient(120% 80% at 30% 10%,${c1},${c2})"><span>${emo}</span><em>coming soon</em></div>`)
